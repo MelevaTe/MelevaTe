@@ -1,32 +1,84 @@
-<div align="center">
-
-<h1>Hi, I'm MelevaTe 👋</h1>
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=420&lines=Frontend+Developer;React+%2B+TypeScript;Learning+SwiftUI;iOS+Development" alt="Typing SVG" />
+<p align="center">
+  <img src="assets/header.gif" alt="MelevaTe: разбитое фарфоровое лицо в готическом соборе" width="100%">
 </p>
 
-</div>
+<p align="center">
+  Осваиваю iOS-разработку на Swift и SwiftUI.<br>
+  Пришёл из фронтенда: React и TypeScript.
+</p>
 
----
+<p align="center">
+  <a href="https://t.me/melevaTE"><img src="assets/stack/telegram.svg" alt="Telegram"></a>
+  <a href="mailto:32_melevate@mail.ru"><img src="assets/stack/mail.svg" alt="Email"></a>
+</p>
 
-Frontend developer transitioning into iOS development.
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/head/projects-dark.svg">
+    <img src="assets/head/projects-light.svg" alt="Проекты">
+  </picture>
+</h3>
 
-Building scalable web applications with React ecosystem tools and currently learning Swift & SwiftUI for native iOS development.
+<table width="100%">
+  <tr><td width="185"><b><a href="https://github.com/MelevaTe/HabitTracker">HabitTracker</a></b></td><td width="500">Трекер привычек для iOS 17: серии дней, календарь активности, напоминания и интерактивный виджет</td><td width="161" align="right" nowrap>SwiftUI</td></tr>
+</table>
 
-## 🛠️ Tech Stack
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/head/hackathons-dark.svg">
+    <img src="assets/head/hackathons-light.svg" alt="Хакатоны">
+  </picture>
+</h3>
 
-## 🌐 Frontend
+<table width="100%">
+  <tr>
+    <td width="185"><b><a href="https://github.com/Digital-Hustle/prognocik-frontend">ПрогноCIк</a></b><br><sub>23–25 окт. 2026</sub></td>
+    <td width="661"><b>«Хакатон Осень 2026»</b> · «Центр-инвест» · Middle<br>Прогнозирует остаток на счёте и кассовые разрывы для малого бизнеса.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Digital-Hustle/hackathon-spring-2026-frontend">obCIdian</a></b><br><sub>20–22 марта 2026</sub></td>
+    <td><b>«Хакатон Весна 2026»</b> · «Центр-инвест»<br>ИИ-чат по документам с заметками, аудио и отчётами. <a href="https://github.com/MelevaTe/hackathon-spring-2026-frontend">Версия с хакатона</a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/MelevaTe/hackathon-Max-frontend">MAX</a></b><br><sub>16 окт. – 30 нояб. 2025</sub></td>
+    <td><b>Студенческий хакатон</b> · MAX × VK Education<br>Помогает найти спортплощадку, забронировать её и построить маршрут.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/MelevaTe/WINNER-hackathon-2025-frontend">SuetaRND</a></b><br><sub>24–26 окт. 2025</sub></td>
+    <td><img src="assets/trophy.svg" alt=""> <b>Победа</b> · <b>«Хакатон Осень 2025»</b> · «Центр-инвест»<br>ИИ-помощник строит на карте маршруты по Ростовской области.</td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/MelevaTe/hackathon-frontend-sping-2025">ТНС энерго</a></b><br><sub>4–6 апр. 2025</sub></td>
+    <td><b>«Хакатон Весна 2025»</b> · «ТНС энерго Ростов-на-Дону»<br>Подбирает выгодную ценовую категорию электроэнергии для бизнеса.</td>
+  </tr>
+</table>
 
-[![Frontend](https://skillicons.dev/icons?i=react,ts,js,vite,webpack,tailwind,redux,sass)](https://skillicons.dev)
+<h3>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/head/stack-dark.svg">
+    <img src="assets/head/stack-light.svg" alt="Стек">
+  </picture>
+</h3>
 
-## 🍎 iOS Development
-
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-
-## 📬 Contact
-
-- 💬 Telegram: [@melevaTE](https://t.me/melevaTE)
-- 📧 Email: [32_melevate@mail.ru](mailto:32_melevate@mail.ru)
+<table width="100%">
+  <tr><td width="185"><b>iOS</b></td><td width="661">
+    <img src="assets/stack/swift.svg" alt="Swift">
+    <img src="assets/stack/swiftui.svg" alt="SwiftUI">
+    <img src="assets/stack/coredata.svg" alt="Core Data">
+    <img src="assets/stack/widgetkit.svg" alt="WidgetKit">
+    <img src="assets/stack/appintents.svg" alt="App Intents">
+    <img src="assets/stack/combine.svg" alt="Combine">
+    <img src="assets/stack/mvvm.svg" alt="MVVM">
+    <img src="assets/stack/xcode.svg" alt="Xcode">
+  </td></tr>
+  <tr><td><b>Frontend</b></td><td>
+    <img src="assets/stack/react.svg" alt="React">
+    <img src="assets/stack/typescript.svg" alt="TypeScript">
+    <img src="assets/stack/javascript.svg" alt="JavaScript">
+    <img src="assets/stack/redux.svg" alt="Redux Toolkit">
+    <img src="assets/stack/vite.svg" alt="Vite">
+    <img src="assets/stack/webpack.svg" alt="Webpack">
+    <img src="assets/stack/tailwind.svg" alt="Tailwind CSS">
+    <img src="assets/stack/sass.svg" alt="Sass">
+  </td></tr>
+</table>
