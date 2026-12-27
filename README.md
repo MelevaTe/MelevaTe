@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="assets/header.gif" alt="MelevaTe: разбитое фарфоровое лицо в готическом соборе" width="100%">
+  <a href="https://github.com/MelevaTe/MelevaTe/blob/main/assets/header.gif">
+    <picture>
+      <source type="image/webp" srcset="https://raw.githubusercontent.com/MelevaTe/MelevaTe/main/assets/header.webp">
+      <img src="https://raw.githubusercontent.com/MelevaTe/MelevaTe/main/assets/header.gif" alt="MelevaTe: разбитое фарфоровое лицо в готическом соборе" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
