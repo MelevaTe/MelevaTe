@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  Осваиваю iOS-разработку на Swift и SwiftUI.<br>
-  Пришёл из фронтенда: React и TypeScript.
+  <b>iOS</b> — Swift, SwiftUI<br>
+  <b>Frontend</b> — React, TypeScript
 </p>
 
 <p align="center">
