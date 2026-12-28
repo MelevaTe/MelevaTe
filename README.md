@@ -30,6 +30,21 @@
 
 <h3>
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/head/open-source-dark.svg">
+    <img src="assets/head/open-source-light.svg" alt="Open source">
+  </picture>
+</h3>
+
+<table width="100%">
+  <tr>
+    <td width="185"><b><a href="https://github.com/Lee-xeo/Claude-Cage">Claude-Cage</a></b></td>
+    <td width="500">Локализация заголовков терминалов и уведомлений об обновлениях на&nbsp;14&nbsp;языках · <a href="https://github.com/Lee-xeo/Claude-Cage/commit/673892dd29eae5ba9a291b19f98ae414a0c615be">Коммит в соавторстве</a></td>
+    <td width="161" align="right">С&nbsp;26 дек. 2026</td>
+  </tr>
+</table>
+
+<h3>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/head/hackathons-dark.svg">
     <img src="assets/head/hackathons-light.svg" alt="Хакатоны">
   </picture>
