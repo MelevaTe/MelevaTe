@@ -37,9 +37,16 @@
 
 <table width="100%">
   <tr>
-    <td width="185"><b><a href="https://github.com/Lee-xeo/Claude-Cage">Claude-Cage</a></b></td>
-    <td width="500">Локализация заголовков терминалов и уведомлений об обновлениях на&nbsp;14&nbsp;языках · <a href="https://github.com/Lee-xeo/Claude-Cage/commit/673892dd29eae5ba9a291b19f98ae414a0c615be">Коммит в соавторстве</a></td>
-    <td width="161" align="right">С&nbsp;26 дек. 2026</td>
+    <td width="185"><b><a href="https://github.com/TelegramMessenger/telegram-macos">telegram-macos</a></b><br><sub>С&nbsp;28 декабря 2026</sub></td>
+    <td width="661">Исправил таймеры в&nbsp;опросах и&nbsp;при трансляции геопозиции. Восстановил тесты, которые сравнивают реализации на&nbsp;Swift и&nbsp;Rust · <a href="https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+is%3Amerged+author%3AMelevaTe">Принятые&nbsp;PR</a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/TelegramMessenger/Loom">Loom</a></b><br><sub>С&nbsp;28 декабря 2026</sub></td>
+    <td>Сократил число выделений памяти при прокрутке списка чатов. Исправил переход к&nbsp;определению и&nbsp;поиск ссылок в&nbsp;редакторе · <a href="https://github.com/TelegramMessenger/Loom/pulls?q=is%3Apr+is%3Amerged+author%3AMelevaTe">Принятые&nbsp;PR</a></td>
+  </tr>
+  <tr>
+    <td><b><a href="https://github.com/Lee-xeo/Claude-Cage">Claude-Cage</a></b><br><sub>С&nbsp;26 декабря 2026</sub></td>
+    <td>Локализация терминалов и&nbsp;уведомлений на&nbsp;14&nbsp;языках · <a href="https://github.com/Lee-xeo/Claude-Cage/commit/673892dd29eae5ba9a291b19f98ae414a0c615be">Коммит в&nbsp;соавторстве</a><br><a href="https://github.com/Lee-xeo/Claude-Cage/issues?q=is%3Aissue+author%3AMelevaTe+label%3Acontribution">Предложил правки</a> для настроек, архива сессий и&nbsp;мобильного браузера</td>
   </tr>
 </table>
 
