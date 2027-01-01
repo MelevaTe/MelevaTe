@@ -46,7 +46,10 @@
   </tr>
   <tr>
     <td><b><a href="https://github.com/Lee-xeo/Claude-Cage">Claude-Cage</a></b><br><sub>С&nbsp;26 декабря 2026</sub></td>
-    <td>Локализация терминалов и&nbsp;уведомлений на&nbsp;14&nbsp;языках · <a href="https://github.com/Lee-xeo/Claude-Cage/commit/673892dd29eae5ba9a291b19f98ae414a0c615be">Коммит в&nbsp;соавторстве</a><br><a href="https://github.com/Lee-xeo/Claude-Cage/issues?q=is%3Aissue+author%3AMelevaTe+label%3Acontribution">Предложил правки</a> для настроек, архива сессий и&nbsp;мобильного браузера</td>
+    <td>
+      Добавил переводы для 578&nbsp;сообщений на&nbsp;14&nbsp;языках. Защитил настройки и&nbsp;историю загрузок от&nbsp;перезаписи при ошибках чтения.<br>
+      <a href="https://github.com/Lee-xeo/Claude-Cage/commits/main/?author=MelevaTe">Мои коммиты</a> · <a href="https://github.com/Lee-xeo/Claude-Cage/search?q=%22Co-authored-by%3A+MelevaTe%22&amp;type=commits">В&nbsp;соавторстве</a> · <a href="https://github.com/Lee-xeo/Claude-Cage/issues?q=is%3Aissue+author%3AMelevaTe+label%3Acontribution">Заявки</a>
+    </td>
   </tr>
 </table>
 
